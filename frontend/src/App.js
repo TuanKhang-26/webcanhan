@@ -11,8 +11,8 @@ function App() {
   const contactInfo = {
     email: "khangtuanhuynh123456@gmail.com", 
     phone: "0908827308",
-    facebook: "https://facebook.com/yourprofile",
-    instagram: "https://instagram.com/yourprofile"
+    facebook: "https://www.facebook.com/tunkhanghuynh/",
+    instagram: "https://www.instagram.com/ht_kh4n9/"
   };
 
   // Hàm kiểm tra kết nối khi vừa vào trang
