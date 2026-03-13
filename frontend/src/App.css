@@ -55,7 +55,54 @@ body {
 .section-content { text-align: left; color: #bbb; line-height: 1.6; }
 
 .contact-list { list-style: none; padding: 0; text-align: left; }
-.contact-item { margin: 10px 0; display: flex; justify-content: space-between; }
+.contact-item { margin: 10px 0; display: flex; justify-content: space-between; gap: 8px; }
 .contact-label { font-weight: bold; color: #888; }
 .contact-link { color: #fff; text-decoration: none; border-bottom: 1px solid #444; }
 .contact-link:hover { color: #61dafb; border-color: #61dafb; }
+
+/* Responsive styles for mobile */
+@media (max-width: 600px) {
+  .portfolio-container {
+    padding: 20px 12px;
+  }
+
+  .profile-card {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+
+  .avatar {
+    width: 110px;
+    height: 110px;
+    margin-bottom: 16px;
+  }
+
+  .name {
+    font-size: 22px;
+  }
+
+  .title {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 14px;
+    margin-top: 16px;
+  }
+
+  .section-content {
+    font-size: 0.9rem;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-value,
+  .contact-link {
+    font-size: 0.9rem;
+    word-break: break-word;
+  }
+}
