@@ -1,0 +1,18 @@
+# 1. Giấu các thư viện (rất nặng, không nên đẩy lên GitHub)
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# 2. Giấu các file cấu hình bảo mật (Chứa mật khẩu Database)
+.env
+backend/.env
+frontend/.env
+
+# 3. Các file rác của hệ thống và IDE
+.DS_Store
+Thumbs.db
+.cursor/
+.vscode/
+
+# 4. Các file build của React
+frontend/build/

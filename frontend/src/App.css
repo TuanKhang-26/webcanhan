@@ -1,0 +1,61 @@
+:root {
+  --bg: #1a1a1a;
+  --card: #252525;
+  --text: #e0e0e0;
+  --accent: #888888;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.portfolio-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.profile-card {
+  background: var(--card);
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border: 1px solid #333;
+  text-align: center;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #444;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+
+.name { font-size: 28px; margin: 10px 0; color: #fff; }
+.title { color: #888; margin-bottom: 30px; }
+
+.section-title {
+  text-align: left;
+  border-bottom: 1px solid #333;
+  padding-bottom: 5px;
+  color: var(--accent);
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.section-content { text-align: left; color: #bbb; line-height: 1.6; }
+
+.contact-list { list-style: none; padding: 0; text-align: left; }
+.contact-item { margin: 10px 0; display: flex; justify-content: space-between; }
+.contact-label { font-weight: bold; color: #888; }
+.contact-link { color: #fff; text-decoration: none; border-bottom: 1px solid #444; }
+.contact-link:hover { color: #61dafb; border-color: #61dafb; }
